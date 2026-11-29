@@ -35,30 +35,30 @@ export default function Navbar() {
             <nav className="hidden md:flex items-center gap-6 border-l border-zinc-100 pl-6">
               <Link
                 href="/links"
-                className={`flex items-center gap-2 tracking-tighter text-sm transition-colors ${
+                className={`flex items-center gap-2 text-sm transition-colors ${
                   isActive("/links")
-                    ? "text-black font-black"
-                    : "text-zinc-400 font-bold hover:text-black"
+                    ? "text-black font-bold"
+                    : "text-zinc-400 font-normal hover:text-black"
                 }`}
               >
                 <Link2 size={14} strokeWidth={3} /> Links
               </Link>
               <Link
                 href="/tags"
-                className={`flex items-center gap-2 tracking-tighter text-sm transition-colors ${
+                className={`flex items-center gap-2 text-sm transition-colors ${
                   isActive("/tags")
-                    ? "text-black font-black"
-                    : "text-zinc-400 font-bold hover:text-black"
+                    ? "text-black font-bold"
+                    : "text-zinc-400 font-normal hover:text-black"
                 }`}
               >
                 <Tag size={14} strokeWidth={3} /> Tags
               </Link>
               <Link
                 href="/account"
-                className={`flex items-center gap-2 tracking-tighter text-sm transition-colors ${
+                className={`flex items-center gap-2 text-sm transition-colors ${
                   isActive("/account")
-                    ? "text-black font-black"
-                    : "text-zinc-400 font-bold hover:text-black"
+                    ? "text-black font-bold"
+                    : "text-zinc-400 font-normal hover:text-black"
                 }`}
               >
                 <User size={14} strokeWidth={3} /> Account
