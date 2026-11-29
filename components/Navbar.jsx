@@ -35,9 +35,9 @@ export default function Navbar() {
             <nav className="hidden md:flex items-center gap-6 border-l border-zinc-100 pl-6">
               <Link
                 href="/links"
-                className={`flex items-center gap-2 text-sm transition-colors ${
+                className={`flex items-center gap-2 tracking-tight text-sm transition-colors ${
                   isActive("/links")
-                    ? "text-black font-bold"
+                    ? "text-black font-semibold"
                     : "text-zinc-400 font-normal hover:text-black"
                 }`}
               >
@@ -45,9 +45,9 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/tags"
-                className={`flex items-center gap-2 text-sm transition-colors ${
+                className={`flex items-center gap-2 tracking-tight text-sm transition-colors ${
                   isActive("/tags")
-                    ? "text-black font-bold"
+                    ? "text-black font-semibold"
                     : "text-zinc-400 font-normal hover:text-black"
                 }`}
               >
@@ -55,9 +55,9 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/account"
-                className={`flex items-center gap-2 text-sm transition-colors ${
+                className={`flex items-center gap-2 tracking-tight text-sm transition-colors ${
                   isActive("/account")
-                    ? "text-black font-bold"
+                    ? "text-black font-semibold"
                     : "text-zinc-400 font-normal hover:text-black"
                 }`}
               >
