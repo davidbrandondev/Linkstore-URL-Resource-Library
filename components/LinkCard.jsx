@@ -76,7 +76,7 @@ export default function LinkCard({ link }) {
                   {link.title}
                 </span>
                 {link.description && (
-                  <p className="text-sm text-zinc-500 line-clamp-2 font-medium leading-relaxed opacity-80">
+                  <p className="text-sm text-zinc-500 line-clamp-2 font-medium opacity-80">
                     {link.description}
                   </p>
                 )}
